@@ -83,7 +83,7 @@ content; this is not a pipeline for untrusted user submissions. Keep the
 The site lists AI safety protests and the activist groups organizing them. All
 listings live in `data/events.json` and `data/groups.json`; see
 [data/README.md](data/README.md) for fields and sources. Run
-`npm run data:check` to validate them offline. The full check and CI include it.
+`npm run data:check` to validate them offline. The full check includes it.
 
 The Markdown markers `<!-- tracker:events -->`, `<!-- tracker:groups -->` and
 `<!-- tracker:calendars -->` insert lists rendered from these files during
@@ -107,11 +107,10 @@ npm run check
 
 The check verifies formatting and TypeScript, builds the site, and tests the
 production output in desktop and mobile Chromium, including reading the Markdown
-without JavaScript. GitHub Actions runs the same
-checks for pushes and pull requests and saves browser diagnostics on failure.
+without JavaScript. Run it locally before pushing; there is no hosted CI.
 
 Playwright is pinned to 1.57.0 for compatibility with this workspace's macOS 13.
-When upgrading it, verify browser support on both the development machine and CI.
+When upgrading it, verify browser support on the development machine.
 
 For individual steps:
 
@@ -144,5 +143,5 @@ routing. Browser code is public; never include credentials in it.
 `AGENTS.md` gives coding agents the repository structure, constraints, commands,
 and verification expectations. `docs/PLAN.md` is a lightweight place to track
 substantial tasks and acceptance criteria. The lockfile, strict TypeScript,
-Prettier, browser checks, and CI provide reproducible feedback without requiring
+Prettier and browser checks provide reproducible feedback without requiring
 a specific agent platform or account.
