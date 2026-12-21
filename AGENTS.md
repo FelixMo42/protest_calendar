@@ -20,8 +20,7 @@ services, analytics, or further deployment infrastructure without a task that ne
 - `src/main.ts`: browser entry point; add focused modules under `src/` as needed.
 - `scripts/render-tracker.ts`: renders the `<!-- tracker:events -->`,
   `<!-- tracker:groups -->` and `<!-- tracker:calendars -->` Markdown markers.
-- `src/tracker.ts`: browser enhancement for the next-protest card, time
-  switch and filters on those static lists.
+- `src/tracker.ts`: browser enhancement for the time switch and filters on those static lists.
 - `src/styles.css`: base styles.
 - `public/`: optional files copied unchanged to the build.
 - `data/`: `events.json` and `groups.json`, with types in `types.ts`; see

@@ -1,20 +1,5 @@
 type When = 'upcoming' | 'past' | 'all';
 
-const monthNames = [
-  'January',
-  'February',
-  'March',
-  'April',
-  'May',
-  'June',
-  'July',
-  'August',
-  'September',
-  'October',
-  'November',
-  'December',
-];
-
 function normalize(value: string) {
   return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 }
@@ -24,14 +9,6 @@ function today() {
   const now = new Date();
   const pad = (value: number) => String(value).padStart(2, '0');
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
-}
-
-function daysBetween(from: string, to: string) {
-  const [a, b] = [from, to].map((value) => {
-    const [year, month, day] = value.split('-').map(Number);
-    return Date.UTC(year!, month! - 1, day!);
-  });
-  return Math.round((b! - a!) / 86_400_000);
 }
 
 function matchesTerms(text: string, query: string) {
@@ -47,7 +24,6 @@ function initializeEvents(tracker: HTMLElement) {
   const list = tracker.querySelector<HTMLOListElement>('[data-events]');
   const count = tracker.querySelector<HTMLElement>('[data-count]');
   const empty = tracker.querySelector<HTMLElement>('[data-empty]');
-  const next = tracker.querySelector<HTMLElement>('[data-next]');
   const search = tracker.querySelector<HTMLInputElement>('#event-search');
   const country = tracker.querySelector<HTMLSelectElement>('#event-country');
   const group = tracker.querySelector<HTMLSelectElement>('#event-group');
@@ -69,30 +45,6 @@ function initializeEvents(tracker: HTMLElement) {
     }),
   );
   let when: When = 'upcoming';
-
-  const upcoming = rows.filter((row) => row.end >= date);
-  const first = upcoming[0];
-  if (next && first) {
-    const title = first.element.querySelector('h3 a');
-    const days = daysBetween(date, first.start);
-    const [year, month, day] = first.start.split('-').map(Number);
-    const label = document.createElement('p');
-    label.className = 'next-label';
-    label.textContent =
-      days <= 0
-        ? 'Happening now'
-        : `Next protest · ${days === 1 ? 'tomorrow' : `in ${days} days`}`;
-    const heading = document.createElement('p');
-    heading.className = 'next-title';
-    const link = document.createElement('a');
-    link.href = title?.getAttribute('href') ?? '#';
-    link.textContent = title?.textContent ?? '';
-    heading.append(link);
-    const meta = document.createElement('p');
-    meta.textContent = `${day} ${monthNames[month! - 1]} ${year} · ${first.element.querySelector('p')?.textContent?.replace(/^\S+\s/, '') ?? ''}`;
-    next.replaceChildren(label, heading, meta);
-    next.hidden = false;
-  }
 
   const update = () => {
     const ordered = when === 'past' ? [...rows].reverse() : rows;

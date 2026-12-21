@@ -9,8 +9,7 @@ and marches, and a directory of the activist groups organizing them.
 
 - Events and groups live in validated JSON under `data/`; every event names a
   known group and an https source link.
-- The homepage lists every event without JavaScript. With JavaScript it shows
-  the next upcoming protest and filters by upcoming/past/all (visitor's local
+- The homepage lists every event without JavaScript. With JavaScript it filters by upcoming/past/all (visitor's local
   date), free-text search, country and group.
 - A groups page lists and searches every group and links their event calendars.
 - A suggest page links to GitHub issue forms for new events and groups.

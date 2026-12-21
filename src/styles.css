@@ -261,28 +261,6 @@ main > p {
   content: ' ·';
 }
 
-.next {
-  margin-block: 1rem;
-  padding: 0.5rem 0 0.5rem 0.9rem;
-  font-family: var(--ui);
-  border-left: 3px solid var(--link);
-}
-
-.next p {
-  display: inline;
-  margin: 0;
-}
-
-.next-label {
-  color: var(--muted);
-}
-
-.next-label::after,
-.next-title::after {
-  content: ' — ';
-  color: var(--muted);
-}
-
 .tracker-controls {
   display: flex;
   flex-wrap: wrap;

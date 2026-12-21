@@ -69,7 +69,6 @@ export async function renderEvents() {
   );
   const groupNames = sorted.map((event) => groupById.get(event.group)!.name);
   return `<section class="tracker" data-tracker aria-label="Events">
-  <aside class="next" data-next hidden aria-live="polite"></aside>
   <div class="tracker-controls" data-controls hidden>
     <div class="segmented" role="group" aria-label="When">
       <button type="button" data-when="upcoming" aria-pressed="true">Upcoming</button>

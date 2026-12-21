@@ -88,8 +88,7 @@ listings live in `data/events.json` and `data/groups.json`; see
 The Markdown markers `<!-- tracker:events -->`, `<!-- tracker:groups -->` and
 `<!-- tracker:calendars -->` insert lists rendered from these files during
 development and builds. Every listing is readable without JavaScript. With
-JavaScript, `src/tracker.ts` adds the next-protest card, the
-upcoming/past/all switch (decided by the visitor's local date, so past events
+JavaScript, `src/tracker.ts` adds the upcoming/past/all switch (decided by the visitor's local date, so past events
 never need removing), search, and country and group filters.
 
 Visitors suggest events and groups through the GitHub issue forms in
