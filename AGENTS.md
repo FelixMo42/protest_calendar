@@ -30,7 +30,7 @@ services, analytics, or further deployment infrastructure without a task that ne
 - `scripts/tracker-data.mjs` and `scripts/check-tracker.mjs`: shared loader and
   validator used by the build, `npm run data:check` and the data tests.
 - `.github/ISSUE_TEMPLATE/`: forms visitors use to suggest events and groups.
-- `tests/`: Playwright tests against the production build.
+- `tests/`: Node tests for the data validator.
 - `docs/`: development plans and architectural decisions.
 - `dist/`: generated output; never edit or commit it.
 
@@ -51,10 +51,8 @@ services, analytics, or further deployment infrastructure without a task that ne
 4. Never put credentials in source or browser code. All client-side configuration,
    including Vite's `VITE_*` variables, is public. Add dependencies only when
    justified and commit the updated lockfile with dependency changes.
-5. Run `npm run check` before handing off code. Install Chromium with
-   `npx playwright install chromium` if needed. Tests use `dist/`, so run
-   `npm run build` before a standalone `npm test`. Add behavior tests when they
-   protect meaningful functionality; avoid tests that merely mirror code.
+5. Run `npm run check` before handing off code. There are no browser tests:
+   check page changes in a browser with `npm run dev`, using your browser tools.
 6. Summarize what changed, verification performed, and any remaining limitations.
    If a check cannot run, state that explicitly.
 
@@ -65,7 +63,7 @@ services, analytics, or further deployment infrastructure without a task that ne
 - `npm run build`: type-check and produce `dist/`.
 - `npm run preview`: serve the production build locally.
 - `npm run format`: format repository files.
-- `npm run check`: formatting, production build, desktop/mobile smoke tests.
+- `npm run check`: formatting, data validation and tests, type-check and build.
 - `npm run data:check`: offline validation of the tracker data and its tests.
 - `npm run deploy`: build and publish to the `deploy` branch (GitHub Pages).
   Only when the user asks.

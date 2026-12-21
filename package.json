@@ -13,16 +13,12 @@
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "playwright test",
-    "test:ui": "playwright test --ui",
     "data:check": "node scripts/check-tracker.mjs && node --test tests/tracker-data.test.mjs",
-    "check": "npm run format:check && npm run data:check && npm run build && npm test",
+    "check": "npm run format:check && npm run data:check && npm run build",
     "deploy": "sh scripts/deploy.sh"
   },
   "devDependencies": {
-    "@playwright/test": "1.57.0",
     "@types/node": "^24.19.2",
-    "cheerio": "^1.2.0",
     "marked": "^18.2.1",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",

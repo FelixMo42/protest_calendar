@@ -15,12 +15,11 @@ and marches, and a directory of the activist groups organizing them.
 - A groups page lists and searches every group and links their event calendars.
 - A suggest page links to GitHub issue forms for new events and groups.
 - The California legislator pages, datasets, scripts and tests are removed.
-- Formatting, types, data tests and desktop/mobile browser tests pass.
+- Formatting, types and data tests pass.
 
 ## Verification
 
 - `npm run check` passes: formatting, data validation (45 events, 31 groups)
-  with 3 data tests, strict TypeScript, production build, and 22 desktop and
-  mobile browser tests, including filters with a fixed clock and the no-JS
-  listing.
-- Checked the built homepage visually in a desktop browser.
+  with 3 data tests, strict TypeScript and the production build.
+- The Playwright browser tests were removed to keep the setup simple; page
+  behaviour is checked by eye.

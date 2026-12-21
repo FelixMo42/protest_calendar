@@ -98,33 +98,23 @@ suggestions to the JSON files by hand.
 
 ## Verify
 
-Install the browser once, then run the full check:
-
 ```sh
-npx playwright install chromium
 npm run check
 ```
 
-The check verifies formatting and TypeScript, builds the site, and tests the
-production output in desktop and mobile Chromium, including reading the Markdown
-without JavaScript. Run it locally before pushing; there is no hosted CI.
-
-Playwright is pinned to 1.57.0 for compatibility with this workspace's macOS 13.
-When upgrading it, verify browser support on the development machine.
+The check verifies formatting, validates the data and runs its tests, then
+type-checks and builds the site. Run it locally before pushing; there is no
+hosted CI and no browser test suite, so check page behaviour by eye with
+`npm run dev`.
 
 For individual steps:
 
 ```sh
 npm run format
+npm run data:check
 npm run typecheck
 npm run build
-npm test
-npm run test:ui
 ```
-
-Build before running tests directly: Playwright launches the production preview
-on port 4173, which must be available. Extend `tests/smoke.spec.ts` or add behavior
-tests as features are introduced.
 
 ## Deploy
 
@@ -136,7 +126,7 @@ This validates the data, builds the site and commits `dist/` to the `deploy`
 branch, which GitHub Pages serves at https://felixmo42.github.io/vole/. Commit
 your changes first: the deploy refuses to run with uncommitted work, so every
 deploy matches a commit. Each deploy adds a commit to `deploy`; nothing is
-force-pushed. Run `npm run check` beforehand to also run the browser tests.
+force-pushed. Run `npm run check` beforehand to also check formatting.
 
 To preview the production build locally, run `npm run build` and then
 `npm run preview`. Asset paths are relative, so the site works under `/vole/`.
