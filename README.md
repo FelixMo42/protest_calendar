@@ -123,13 +123,13 @@ npm run deploy
 ```
 
 This validates the data, builds the site and commits `dist/` to the `deploy`
-branch, which GitHub Pages serves at https://felixmo42.github.io/vole/. Commit
+branch, which GitHub Pages serves at https://felixmo42.github.io/protest_calendar/. Commit
 your changes first: the deploy refuses to run with uncommitted work, so every
 deploy matches a commit. Each deploy adds a commit to `deploy`; nothing is
 force-pushed. Run `npm run check` beforehand to also check formatting.
 
 To preview the production build locally, run `npm run build` and then
-`npm run preview`. Asset paths are relative, so the site works under `/vole/`.
+`npm run preview`. Asset paths are relative, so the site works under `/protest_calendar/`.
 Browser code is public; never include credentials in it.
 
 ## Working with agents

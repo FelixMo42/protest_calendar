@@ -1,6 +1,6 @@
 #!/bin/sh
 # Build the site and publish dist/ to the `deploy` branch, which GitHub Pages
-# serves at https://felixmo42.github.io/vole/. Each deploy is a new commit on
+# serves at https://felixmo42.github.io/protest_calendar/. Each deploy is a new commit on
 # top of the branch; nothing is force-pushed.
 set -eu
 
@@ -36,4 +36,4 @@ if git -C "$worktree" diff --cached --quiet; then
 fi
 git -C "$worktree" commit --quiet -m "Deploy $source_commit"
 git -C "$worktree" push --quiet origin "HEAD:$branch"
-echo "Deployed $source_commit to $branch. Live in a minute or two at https://felixmo42.github.io/vole/"
+echo "Deployed $source_commit to $branch. Live in a minute or two at https://felixmo42.github.io/protest_calendar/"
