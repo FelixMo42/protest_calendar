@@ -4,7 +4,7 @@
 
 This repository is a static site that tracks AI safety protests and activist
 groups. Keep it static unless the user asks for a backend. Do not add product content, frameworks, remote
-services, analytics, or deployment infrastructure without a task that needs them.
+services, analytics, or further deployment infrastructure without a task that needs them.
 
 ## Layout
 
@@ -67,6 +67,8 @@ services, analytics, or deployment infrastructure without a task that needs them
 - `npm run format`: format repository files.
 - `npm run check`: formatting, production build, desktop/mobile smoke tests.
 - `npm run data:check`: offline validation of the tracker data and its tests.
+- `npm run deploy`: build and publish to the `deploy` branch (GitHub Pages).
+  Only when the user asks.
 
 Agents can use their available browser tools with the local server. No particular
 agent provider, hosted service, or external credential is required.

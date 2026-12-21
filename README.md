@@ -126,17 +126,21 @@ Build before running tests directly: Playwright launches the production preview
 on port 4173, which must be available. Extend `tests/smoke.spec.ts` or add behavior
 tests as features are introduced.
 
-## Static hosting
+## Deploy
 
 ```sh
-npm run build
-npm run preview
+npm run deploy
 ```
 
-Publish the generated `dist/` directory to a static host. Asset paths are relative
-so the starter also works under a subdirectory. No deployment is configured.
-Client-side routing, if added later, needs an appropriate host fallback or hash
-routing. Browser code is public; never include credentials in it.
+This validates the data, builds the site and commits `dist/` to the `deploy`
+branch, which GitHub Pages serves at https://felixmo42.github.io/vole/. Commit
+your changes first: the deploy refuses to run with uncommitted work, so every
+deploy matches a commit. Each deploy adds a commit to `deploy`; nothing is
+force-pushed. Run `npm run check` beforehand to also run the browser tests.
+
+To preview the production build locally, run `npm run build` and then
+`npm run preview`. Asset paths are relative, so the site works under `/vole/`.
+Browser code is public; never include credentials in it.
 
 ## Working with agents
 
