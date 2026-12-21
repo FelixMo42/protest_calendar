@@ -1,40 +1,372 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Vole</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="./assets/style.css">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-    </head>
-    <body>
-        <div id="root"></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AI safety protests, marches and the activist groups organizing them."
+    />
+    <title>AI safety protest tracker</title>
+    <script type="module" crossorigin src="./assets/index-sLccd282.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2HG3Mu3.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="./index.html">AI safety protest tracker</a>
+      <nav aria-label="Site">
+        <a href="./index.html">Events</a>
+        <a href="./groups.html">Groups</a>
+        <a href="./suggest.html">Suggest</a>
+      </nav>
+    </header>
+    <div class="page-layout">
+      <!-- page-toc:start -->
 
-        <!-- this makes me very unhappy, I want to just import one script and be done with it -->
-        <script src="https://apis.google.com/js/api.js"></script>
-        <script src="https://accounts.google.com/gsi/client"></script>
-        <script type="module">
-            import main from "./out/index.js"
+<!-- page-toc:end -->
+      <main id="app" aria-label="Application">
+        <!-- page-content:start -->
+<h1 id="ai-safety-protest-tracker">AI safety protest tracker</h1>
+<p>Protests, marches and the groups organizing them. Each listing links to the
+organizer&#39;s page or a news report.</p>
+<section class="tracker" data-tracker aria-label="Events">
+  <aside class="next" data-next hidden aria-live="polite"></aside>
+  <div class="tracker-controls" data-controls hidden>
+    <div class="segmented" role="group" aria-label="When">
+      <button type="button" data-when="upcoming" aria-pressed="true">Upcoming</button>
+      <button type="button" data-when="past" aria-pressed="false">Past</button>
+      <button type="button" data-when="all" aria-pressed="false">All</button>
+    </div>
+    <label class="visually-hidden" for="event-search">Search events</label>
+    <input id="event-search" type="search" placeholder="Search title, city or group" autocomplete="off">
+    <label class="visually-hidden" for="event-country">Country</label>
+    <select id="event-country"><option value="">All countries</option><option>Australia</option><option>Belgium</option><option>Canada</option><option>France</option><option>Germany</option><option>India</option><option>Netherlands</option><option>Spain</option><option>Sweden</option><option>UK</option><option>USA</option></select>
+    <label class="visually-hidden" for="event-group">Group</label>
+    <select id="event-group"><option value="">All groups</option><option>PauseAI</option><option>PauseAI Australia</option><option>PauseAI Belgium</option><option>PauseAI Canada</option><option>PauseAI Deutschland</option><option>PauseAI España</option><option>PauseAI Nederland</option><option>PauseAI Sverige</option><option>PauseAI UK</option><option>PauseAI US</option><option>PauseIA France</option><option>People for a Pause</option><option>Pull the Plug</option><option>Stop The AI Race</option></select>
+  </div>
+  <p class="tracker-count" data-count aria-live="polite">45 events</p>
+  <ol class="events" data-events>
+<li class="event" data-event data-start="2026-02-16" data-end="2026-02-20" data-country="India" data-group="PauseAI" data-search="India AI Impact Summit: Make Your Voice Heard New Delhi, India PauseAI Protest">
+  <time class="event-day" datetime="2026-02-16"><b>16</b><span>Feb 2026</span></time>
+  <div>
+    <h3><a href="https://pauseai.info/events/india-summit-2026">India AI Impact Summit: Make Your Voice Heard</a></h3>
+    <p><span class="tag tag-protest">Protest</span> New Delhi, India · PauseAI · until 20 Feb 2026</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-02-21" data-end="2026-02-21" data-country="Belgium" data-group="PauseAI" data-search="PauseCon Brussels Brussels, Belgium PauseAI Conference">
+  <time class="event-day" datetime="2026-02-21"><b>21</b><span>Feb 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/wtuyu7zy">PauseCon Brussels</a></h3>
+    <p><span class="tag tag-conference">Conference</span> Brussels, Belgium · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-02-23" data-end="2026-02-23" data-country="Belgium" data-group="PauseAI" data-search="PauseAI Demonstration at the European Parliament Brussels, Belgium PauseAI Protest">
+  <time class="event-day" datetime="2026-02-23"><b>23</b><span>Feb 2026</span></time>
+  <div>
+    <h3><a href="https://pauseai.info/events/brussels-ep-protest-2026">PauseAI Demonstration at the European Parliament</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Brussels, Belgium · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-02-28" data-end="2026-02-28" data-country="UK" data-group="PauseAI UK" data-search="PauseAI and Pull the Plug protest London, UK PauseAI UK Protest">
+  <time class="event-day" datetime="2026-02-28"><b>28</b><span>Feb 2026</span></time>
+  <div>
+    <h3><a href="https://pauseai.info/news/protest-london-feb-2026">PauseAI and Pull the Plug protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> London, UK · PauseAI UK</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-03-21" data-end="2026-03-21" data-country="Canada" data-group="PauseAI Canada" data-search="PauseAI protest at Google Montréal, Canada PauseAI Canada Protest">
+  <time class="event-day" datetime="2026-03-21"><b>21</b><span>Mar 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/vw3nk8e6">PauseAI protest at Google</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Montréal, Canada · PauseAI Canada</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-03-21" data-end="2026-03-21" data-country="USA" data-group="Stop The AI Race" data-search="March on Anthropic, OpenAI and xAI San Francisco, USA Stop The AI Race March">
+  <time class="event-day" datetime="2026-03-21"><b>21</b><span>Mar 2026</span></time>
+  <div>
+    <h3><a href="https://stoptherace.ai/">March on Anthropic, OpenAI and xAI</a></h3>
+    <p><span class="tag tag-march">March</span> San Francisco, USA · Stop The AI Race</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-04-13" data-end="2026-04-13" data-country="USA" data-group="PauseAI US" data-search="PauseAI protest at the US Capitol Washington DC, USA PauseAI US Protest">
+  <time class="event-day" datetime="2026-04-13"><b>13</b><span>Apr 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/jogj70dj">PauseAI protest at the US Capitol</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Washington DC, USA · PauseAI US</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-05-01" data-end="2026-05-01" data-country="France" data-group="PauseIA France" data-search="PauseIA protest Grenoble, France PauseIA France Protest">
+  <time class="event-day" datetime="2026-05-01"><b>1</b><span>May 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/rtlg9u0g">PauseIA protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Grenoble, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-05-01" data-end="2026-05-01" data-country="France" data-group="PauseIA France" data-search="PauseIA protest Paris, France PauseIA France Protest">
+  <time class="event-day" datetime="2026-05-01"><b>1</b><span>May 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/jqsi9hrk">PauseIA protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Paris, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-05-02" data-end="2026-05-02" data-country="USA" data-group="PauseAI" data-search="PauseAI protest at the Rhode Island State House Providence, USA PauseAI Protest">
+  <time class="event-day" datetime="2026-05-02"><b>2</b><span>May 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/5ogpkrwo">PauseAI protest at the Rhode Island State House</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Providence, USA · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-07-11" data-end="2026-07-11" data-country="USA" data-group="Stop The AI Race" data-search="March on OpenAI, Anthropic and Google DeepMind San Francisco, USA Stop The AI Race March">
+  <time class="event-day" datetime="2026-07-11"><b>11</b><span>Jul 2026</span></time>
+  <div>
+    <h3><a href="https://missionlocal.org/2026/07/san-francisco-protest-ai-openai-anthropic-google/">March on OpenAI, Anthropic and Google DeepMind</a></h3>
+    <p><span class="tag tag-march">March</span> San Francisco, USA · Stop The AI Race</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-07-22" data-end="2026-09-14" data-country="USA" data-group="Stop The AI Race" data-search="Occupy OpenAI sit-in San Francisco, USA Stop The AI Race Protest">
+  <time class="event-day" datetime="2026-07-22"><b>22</b><span>Jul 2026</span></time>
+  <div>
+    <h3><a href="https://stoptherace.ai/">Occupy OpenAI sit-in</a></h3>
+    <p><span class="tag tag-protest">Protest</span> San Francisco, USA · Stop The AI Race · until 14 Sep 2026</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-08-10" data-end="2026-08-10" data-country="USA" data-group="PauseAI" data-search="PauseAI protest Anchorage, USA PauseAI Protest">
+  <time class="event-day" datetime="2026-08-10"><b>10</b><span>Aug 2026</span></time>
+  <div>
+    <h3><a href="https://www.alaskasnewssource.com/2026/08/18/alaskans-advocate-slowing-ai-advance/">PauseAI protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Anchorage, USA · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-05" data-end="2026-09-07" data-country="UK" data-group="PauseAI" data-search="PauseCon London &#39;26 London, UK PauseAI Conference">
+  <time class="event-day" datetime="2026-09-05"><b>5</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://pauseai.info/events/pausecon-london-2026">PauseCon London &#39;26</a></h3>
+    <p><span class="tag tag-conference">Conference</span> London, UK · PauseAI · until 7 Sep 2026</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-08" data-end="2026-09-08" data-country="Australia" data-group="PauseAI Australia" data-search="PauseAI protest at the Australia AI Summit Melbourne, Australia PauseAI Australia Protest">
+  <time class="event-day" datetime="2026-09-08"><b>8</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/4jqbp20b">PauseAI protest at the Australia AI Summit</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Melbourne, Australia · PauseAI Australia</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-12" data-end="2026-09-12" data-country="Netherlands" data-group="PauseAI Nederland" data-search="PauseAI marches for the Climate Amsterdam, Netherlands PauseAI Nederland March">
+  <time class="event-day" datetime="2026-09-12"><b>12</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/17zr3639">PauseAI marches for the Climate</a></h3>
+    <p><span class="tag tag-march">March</span> Amsterdam, Netherlands · PauseAI Nederland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-14" data-end="2026-09-14" data-country="USA" data-group="PauseAI" data-search="PauseAI protest at the State Department Washington DC, USA PauseAI Protest">
+  <time class="event-day" datetime="2026-09-14"><b>14</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/mxuvnerm">PauseAI protest at the State Department</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Washington DC, USA · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-14" data-end="2026-09-18" data-country="Spain" data-group="PauseAI España" data-search="PauseAI protest at Anthropic Madrid, Spain PauseAI España Protest">
+  <time class="event-day" datetime="2026-09-14"><b>14</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/29vob4mv">PauseAI protest at Anthropic</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Madrid, Spain · PauseAI España · until 18 Sep 2026</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-15" data-end="2026-09-15" data-country="Germany" data-group="PauseAI Deutschland" data-search="PauseAI protest Berlin, Germany PauseAI Deutschland Protest">
+  <time class="event-day" datetime="2026-09-15"><b>15</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/3pdqt325">PauseAI protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Berlin, Germany · PauseAI Deutschland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-16" data-end="2026-09-16" data-country="UK" data-group="PauseAI UK" data-search="Emergency Westminster Protest London, UK PauseAI UK Protest">
+  <time class="event-day" datetime="2026-09-16"><b>16</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/gjokfxob">Emergency Westminster Protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> London, UK · PauseAI UK</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-19" data-end="2026-09-19" data-country="USA" data-group="People for a Pause" data-search="Trump and Xi, make an AI pause deal Washington DC, USA People for a Pause Protest">
+  <time class="event-day" datetime="2026-09-19"><b>19</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/ucnncf7s">Trump and Xi, make an AI pause deal</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Washington DC, USA · People for a Pause</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-21" data-end="2026-09-21" data-country="Belgium" data-group="PauseAI Belgium" data-search="PauseAI Demonstration: The Timeline Brussels, Belgium PauseAI Belgium Protest">
+  <time class="event-day" datetime="2026-09-21"><b>21</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/s8bbku99">PauseAI Demonstration: The Timeline</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Brussels, Belgium · PauseAI Belgium</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-21" data-end="2026-09-21" data-country="France" data-group="PauseIA France" data-search="PauseIA protest Toulouse, France PauseIA France Protest">
+  <time class="event-day" datetime="2026-09-21"><b>21</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/878b5hi1">PauseIA protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Toulouse, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-23" data-end="2026-09-23" data-country="France" data-group="PauseIA France" data-search="Manifestation PauseIA Paris, France PauseIA France Protest">
+  <time class="event-day" datetime="2026-09-23"><b>23</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/q6hr8d2w">Manifestation PauseIA</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Paris, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-25" data-end="2026-09-25" data-country="France" data-group="PauseIA France" data-search="PauseIA protest Grenoble, France PauseIA France Protest">
+  <time class="event-day" datetime="2026-09-25"><b>25</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/e3mu0fnj">PauseIA protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Grenoble, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-09-26" data-end="2026-09-26" data-country="Canada" data-group="PauseAI Canada" data-search="PauseAI protest, Phillips Square Montréal, Canada PauseAI Canada Protest">
+  <time class="event-day" datetime="2026-09-26"><b>26</b><span>Sep 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/d40dp5ed">PauseAI protest, Phillips Square</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Montréal, Canada · PauseAI Canada</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-10-24" data-end="2026-10-24" data-country="USA" data-group="PauseAI" data-search="PauseAI protest Boise, USA PauseAI Protest">
+  <time class="event-day" datetime="2026-10-24"><b>24</b><span>Oct 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/iw08xfsp">PauseAI protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Boise, USA · PauseAI</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-10-25" data-end="2026-10-25" data-country="Sweden" data-group="PauseAI Sverige" data-search="PauseAI Demonstration Stockholm, Sweden PauseAI Sverige Protest">
+  <time class="event-day" datetime="2026-10-25"><b>25</b><span>Oct 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/8nfundik">PauseAI Demonstration</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Stockholm, Sweden · PauseAI Sverige</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-10-30" data-end="2026-10-30" data-country="Netherlands" data-group="PauseAI Nederland" data-search="PauseAI demo at ASML Veldhoven, Netherlands PauseAI Nederland Protest">
+  <time class="event-day" datetime="2026-10-30"><b>30</b><span>Oct 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/wko1elj4">PauseAI demo at ASML</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Veldhoven, Netherlands · PauseAI Nederland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-01" data-end="2026-11-01" data-country="Germany" data-group="PauseAI Deutschland" data-search="Pause AI! For a human future Berlin, Germany PauseAI Deutschland Protest">
+  <time class="event-day" datetime="2026-11-01"><b>1</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/ncr5ylrh">Pause AI! For a human future</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Berlin, Germany · PauseAI Deutschland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="Germany" data-group="PauseAI Deutschland" data-search="March for an AI Treaty: Berlin Berlin, Germany PauseAI Deutschland March">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/1k7hxuae">March for an AI Treaty: Berlin</a></h3>
+    <p><span class="tag tag-march">March</span> Berlin, Germany · PauseAI Deutschland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="Australia" data-group="PauseAI Australia" data-search="Community gathering on AI and our future Brisbane, Australia PauseAI Australia Protest">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://www.facebook.com/share/1FWTCd3Dpz/">Community gathering on AI and our future</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Brisbane, Australia · PauseAI Australia</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="Canada" data-group="PauseAI Canada" data-search="March for an AI Treaty Montréal, Canada PauseAI Canada March">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/g93q6ksk">March for an AI Treaty</a></h3>
+    <p><span class="tag tag-march">March</span> Montréal, Canada · PauseAI Canada</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="France" data-group="PauseIA France" data-search="Marche pour un traité en IA Paris, France PauseIA France March">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/stop-pjeb">Marche pour un traité en IA</a></h3>
+    <p><span class="tag tag-march">March</span> Paris, France · PauseIA France</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="Canada" data-group="PauseAI Canada" data-search="March for an AI Treaty Toronto, Canada PauseAI Canada March">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/20vit6m2">March for an AI Treaty</a></h3>
+    <p><span class="tag tag-march">March</span> Toronto, Canada · PauseAI Canada</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-14" data-end="2026-11-14" data-country="USA" data-group="Stop The AI Race" data-search="March for an AI Treaty (San Francisco, New York, Washington DC) San Francisco, USA Stop The AI Race March">
+  <time class="event-day" datetime="2026-11-14"><b>14</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363">March for an AI Treaty (San Francisco, New York, Washington DC)</a></h3>
+    <p><span class="tag tag-march">March</span> San Francisco, USA · Stop The AI Race</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-17" data-end="2026-11-17" data-country="Belgium" data-group="PauseAI Belgium" data-search="PauseAI demonstration at the ApplyAI summit Brussels, Belgium PauseAI Belgium Protest">
+  <time class="event-day" datetime="2026-11-17"><b>17</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/krjiuklt">PauseAI demonstration at the ApplyAI summit</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Brussels, Belgium · PauseAI Belgium</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-21" data-end="2026-11-21" data-country="UK" data-group="PauseAI UK" data-search="March Against AI Extinction London, UK PauseAI UK March">
+  <time class="event-day" datetime="2026-11-21"><b>21</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://pauseai.uk/demonstrations/march-against-ai-extinction-nov-26">March Against AI Extinction</a></h3>
+    <p><span class="tag tag-march">March</span> London, UK · PauseAI UK</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-21" data-end="2026-11-21" data-country="Spain" data-group="PauseAI España" data-search="PauseAI protest Madrid, Spain PauseAI España Protest">
+  <time class="event-day" datetime="2026-11-21"><b>21</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/c969qkzo">PauseAI protest</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Madrid, Spain · PauseAI España</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-11-28" data-end="2026-11-28" data-country="Germany" data-group="PauseAI Deutschland" data-search="PauseAI! Stoppt den KI-Kontrollverlust Munich, Germany PauseAI Deutschland Protest">
+  <time class="event-day" datetime="2026-11-28"><b>28</b><span>Nov 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/e27yijnw">PauseAI! Stoppt den KI-Kontrollverlust</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Munich, Germany · PauseAI Deutschland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-12-05" data-end="2026-12-05" data-country="UK" data-group="Pull the Plug" data-search="March Against the Machines (PauseAI bloc) London, UK Pull the Plug March">
+  <time class="event-day" datetime="2026-12-05"><b>5</b><span>Dec 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/1387rdxf">March Against the Machines (PauseAI bloc)</a></h3>
+    <p><span class="tag tag-march">March</span> London, UK · Pull the Plug</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-12-05" data-end="2026-12-05" data-country="Sweden" data-group="PauseAI Sverige" data-search="PauseAI Demonstration Malmö Malmö, Sweden PauseAI Sverige Protest">
+  <time class="event-day" datetime="2026-12-05"><b>5</b><span>Dec 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/kc35rspp">PauseAI Demonstration Malmö</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Malmö, Sweden · PauseAI Sverige</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-12-05" data-end="2026-12-05" data-country="Sweden" data-group="PauseAI Sverige" data-search="PauseAI Demonstration Stockholm, Sweden PauseAI Sverige Protest">
+  <time class="event-day" datetime="2026-12-05"><b>5</b><span>Dec 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/39ydlykg">PauseAI Demonstration</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Stockholm, Sweden · PauseAI Sverige</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2026-12-13" data-end="2026-12-13" data-country="Netherlands" data-group="PauseAI Nederland" data-search="It&#39;s Not Too Late to Regulate AI Amsterdam, Netherlands PauseAI Nederland Protest">
+  <time class="event-day" datetime="2026-12-13"><b>13</b><span>Dec 2026</span></time>
+  <div>
+    <h3><a href="https://lu.ma/jjvwvkuk">It&#39;s Not Too Late to Regulate AI</a></h3>
+    <p><span class="tag tag-protest">Protest</span> Amsterdam, Netherlands · PauseAI Nederland</p>
+  </div>
+</li>
+<li class="event" data-event data-start="2027-04-10" data-end="2027-04-10" data-country="UK" data-group="PauseAI UK" data-search="March Against AI Extinction London, UK PauseAI UK March">
+  <time class="event-day" datetime="2027-04-10"><b>10</b><span>Apr 2027</span></time>
+  <div>
+    <h3><a href="https://pauseai.uk/demonstrations/march-against-ai-extinction-apr-27">March Against AI Extinction</a></h3>
+    <p><span class="tag tag-march">March</span> London, UK · PauseAI UK</p>
+  </div>
+</li>
+  </ol>
+  <p class="empty" data-empty hidden>No events match. New dates usually appear on the <a href="./groups.html#calendars">organizers' calendars</a> first.</p>
+</section>
 
-            gapi.load('client', async () => {
-                const CLIENT_ID = '58162170342-5o406aotvp1vsoknlu8vdtnboj3latp8.apps.googleusercontent.com'
-                const API_KEY = 'AIzaSyDFuv28UyBhmAffM5ZutuJEitPteZcodlg'
-                const DISCOVERY_DOC = 'https://sheets.googleapis.com/$discovery/rest?version=v4'
-                const SCOPES = 'https://www.googleapis.com/auth/spreadsheets.readonly'
-
-                await gapi.client.init({
-                    apiKey: API_KEY,
-                    discoveryDocs: [DISCOVERY_DOC]
-                })
-            
-                gapi.auth = google.accounts.oauth2.initTokenClient({
-                    client_id: CLIENT_ID,
-                    scope: SCOPES,
-                })
-                
-                main(gapi)
-            })
-        </script>
-    </body>
+<!-- page-content:end -->
+      </main>
+    </div>
+  </body>
 </html>
