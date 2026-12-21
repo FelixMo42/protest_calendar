@@ -1,4 +1,4 @@
-# Markdown static web template
+# AI safety protest tracker
 
 Write pages in Markdown, with TypeScript and plain CSS available for
 browser interactions. Vite renders Markdown to HTML during development and builds;
@@ -78,30 +78,23 @@ shipped as a browser dependency. Raw HTML is supported for repository-authored
 content; this is not a pipeline for untrusted user submissions. Keep the
 `<!-- page-content -->` marker in `index.html` where the content should appear.
 
-## Reusable legislator data
+## Tracker data
 
-The two JSON datasets in `data/` contain California's serving Senate and Assembly
-members, plus separate vacancy records covering every district. They include
-official profile links, party, district, available office details, and source and
-verification metadata. They can be imported by any page or tool without a backend.
+The site lists AI safety protests and the activist groups organizing them. All
+listings live in `data/events.json` and `data/groups.json`; see
+[data/README.md](data/README.md) for fields and sources. Run
+`npm run data:check` to validate them offline. The full check and CI include it.
 
-See [data/README.md](data/README.md) for fields, reuse examples, coverage limits,
-and refresh instructions. Run `npm run data:update` to fetch the latest official
-rosters and `npm run data:check` to validate the stored data offline. The full
-check and CI include data validation; builds never fetch live rosters.
+The Markdown markers `<!-- tracker:events -->`, `<!-- tracker:groups -->` and
+`<!-- tracker:calendars -->` insert lists rendered from these files during
+development and builds. Every listing is readable without JavaScript. With
+JavaScript, `src/tracker.ts` adds the next-protest card, the
+upcoming/past/all switch (decided by the visitor's local date, so past events
+never need removing), search, and country and group filters.
 
-The State Senate and State Assembly pages include searchable member tables.
-The Markdown markers `<!-- legislators:senate -->` and
-`<!-- legislators:assembly -->` insert lists rendered from these datasets during
-development and builds. Search filters by name, party, exact district number,
-available counties, and next election year, ignoring accents and case. Multiple words narrow the
-results together. The lists remain readable without JavaScript; search controls
-appear when the browser enhancement loads. Dataset changes refresh the preview.
-
-The Next election column shows each seat's next regular general-election year
-as of the dataset's election-schedule date. It does not establish the incumbent's
-candidacy or eligibility, and excludes special elections. Schedule sources and
-calculation details are documented in `data/README.md`.
+Visitors suggest events and groups through the GitHub issue forms in
+`.github/ISSUE_TEMPLATE/`, linked from the Suggest page. Add accepted
+suggestions to the JSON files by hand.
 
 ## Verify
 

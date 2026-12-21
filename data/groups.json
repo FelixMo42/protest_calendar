@@ -1,0 +1,229 @@
+[
+  {
+    "id": "pauseai-at",
+    "name": "PauseAI Österreich",
+    "kind": "National chapter",
+    "country": "Austria",
+    "url": "https://pauseai.at"
+  },
+  {
+    "id": "pauseai-au",
+    "name": "PauseAI Australia",
+    "kind": "National chapter",
+    "country": "Australia",
+    "url": "https://pauseai.org.au/"
+  },
+  {
+    "id": "pauseai-be",
+    "name": "PauseAI Belgium",
+    "kind": "National chapter",
+    "country": "Belgium",
+    "url": "https://pauseai.be/"
+  },
+  {
+    "id": "pauseai-ca",
+    "name": "PauseAI Canada",
+    "kind": "National chapter",
+    "country": "Canada",
+    "url": "https://pauseai.ca/en/"
+  },
+  {
+    "id": "pauseai-ch",
+    "name": "PauseAI Switzerland",
+    "kind": "National chapter",
+    "country": "Switzerland",
+    "url": "https://pause-ai.ch/"
+  },
+  {
+    "id": "pauseai-cz",
+    "name": "PauseAI Česko",
+    "kind": "National chapter",
+    "country": "Czech Republic",
+    "url": "https://www.pauseai.cz/"
+  },
+  {
+    "id": "pauseai-de",
+    "name": "PauseAI Deutschland",
+    "kind": "National chapter",
+    "country": "Germany",
+    "url": "https://www.pause-ai.de/"
+  },
+  {
+    "id": "pauseai-es",
+    "name": "PauseAI España",
+    "kind": "National chapter",
+    "country": "Spain",
+    "url": "https://pauseai.es"
+  },
+  {
+    "id": "pauseai-fr",
+    "name": "PauseIA France",
+    "kind": "National chapter",
+    "country": "France",
+    "url": "https://pauseia.fr"
+  },
+  {
+    "id": "pauseai-gh",
+    "name": "PauseAI Ghana",
+    "kind": "National chapter",
+    "country": "Ghana",
+    "contact": "ghana@pauseai.info"
+  },
+  {
+    "id": "pauseai-global",
+    "name": "PauseAI",
+    "kind": "Global network",
+    "country": "International",
+    "url": "https://pauseai.info",
+    "calendar": "https://pauseai.info/protests",
+    "focus": "Confederation of national campaign groups calling for a pause on training the most powerful AI systems."
+  },
+  {
+    "id": "pauseai-ie",
+    "name": "PauseAI Ireland",
+    "kind": "National chapter",
+    "country": "Ireland",
+    "url": "https://pauseaiireland.com/"
+  },
+  {
+    "id": "pauseai-il",
+    "name": "PauseAI Israel",
+    "kind": "National chapter",
+    "country": "Israel",
+    "contact": "israel@pauseai.info"
+  },
+  {
+    "id": "pauseai-in",
+    "name": "PauseAI India",
+    "kind": "National chapter",
+    "country": "India",
+    "url": "https://chat.whatsapp.com/JnlRNLPmwTGJASNNB44RN3",
+    "focus": "Organized through a WhatsApp group."
+  },
+  {
+    "id": "pauseai-it",
+    "name": "PauseAI Italia",
+    "kind": "National chapter",
+    "country": "Italy",
+    "url": "https://www.pauseai.it/"
+  },
+  {
+    "id": "pauseai-jp",
+    "name": "PauseAI Japan",
+    "kind": "National chapter",
+    "country": "Japan",
+    "url": "https://translation.agi-hub.ai/pauseai/"
+  },
+  {
+    "id": "pauseai-ke",
+    "name": "PauseAI Kenya",
+    "kind": "National chapter",
+    "country": "Kenya",
+    "url": "https://x.com/Pauseaikenya"
+  },
+  {
+    "id": "pauseai-kr",
+    "name": "PauseAI South Korea",
+    "kind": "National chapter",
+    "country": "South Korea",
+    "url": "https://open.kakao.com/o/pnOIX4Xi",
+    "focus": "KakaoTalk open chat (English); a Korean chat also exists."
+  },
+  {
+    "id": "pauseai-ng",
+    "name": "PauseAI Nigeria",
+    "kind": "National chapter",
+    "country": "Nigeria",
+    "url": "https://chat.whatsapp.com/L4o2IiOX1HI2GWQi0J9ZJv",
+    "focus": "Organized through a WhatsApp group."
+  },
+  {
+    "id": "pauseai-nl",
+    "name": "PauseAI Nederland",
+    "kind": "National chapter",
+    "country": "Netherlands",
+    "url": "https://pauseai.nl"
+  },
+  {
+    "id": "pauseai-pl",
+    "name": "PauseAI Polska",
+    "kind": "National chapter",
+    "country": "Poland",
+    "url": "https://pauseai.pl/"
+  },
+  {
+    "id": "pauseai-ro",
+    "name": "PauseAI România",
+    "kind": "National chapter",
+    "country": "Romania",
+    "url": "https://pauseai.ro/"
+  },
+  {
+    "id": "pauseai-rs",
+    "name": "PauseAI Srbija",
+    "kind": "National chapter",
+    "country": "Serbia",
+    "url": "https://pauseai.rs/"
+  },
+  {
+    "id": "pauseai-se",
+    "name": "PauseAI Sverige",
+    "kind": "National chapter",
+    "country": "Sweden",
+    "url": "https://pauseai.se/"
+  },
+  {
+    "id": "pauseai-ug",
+    "name": "PauseAI Uganda",
+    "kind": "National chapter",
+    "country": "Uganda",
+    "contact": "uganda@pauseai.info"
+  },
+  {
+    "id": "pauseai-uk",
+    "name": "PauseAI UK",
+    "kind": "National chapter",
+    "country": "UK",
+    "url": "https://pauseai.uk/"
+  },
+  {
+    "id": "pauseai-us",
+    "name": "PauseAI US",
+    "kind": "Independent group",
+    "country": "USA",
+    "url": "https://www.pauseai-us.org/",
+    "focus": "US grassroots pause campaign; organizes lobby days such as PauseCon DC."
+  },
+  {
+    "id": "people-for-a-pause",
+    "name": "People for a Pause",
+    "kind": "Independent group",
+    "country": "USA",
+    "focus": "Washington DC protests, including the September 2026 call for a US–China AI pause deal."
+  },
+  {
+    "id": "pull-the-plug",
+    "name": "Pull the Plug",
+    "kind": "Independent group",
+    "country": "UK",
+    "focus": "UK direct-action group; co-organized London marches with PauseAI UK."
+  },
+  {
+    "id": "stop-ai",
+    "name": "Stop AI",
+    "kind": "Independent group",
+    "country": "USA",
+    "url": "https://www.stopai.info/",
+    "calendar": "https://lu.ma/stopai_info",
+    "focus": "San Francisco group formed in 2024; seeks a permanent ban on AGI and uses civil disobedience such as blockades."
+  },
+  {
+    "id": "stop-the-ai-race",
+    "name": "Stop The AI Race",
+    "kind": "Independent group",
+    "country": "USA",
+    "url": "https://stoptherace.ai/",
+    "calendar": "https://luma.com/stop-the-ai-race",
+    "focus": "Marches on AI labs for a conditional pause and an AI treaty; ran the 2026 multi-city March for an AI Treaty."
+  }
+]

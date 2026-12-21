@@ -2,7 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { marked, Marked } from 'marked';
 import { defineConfig } from 'vite';
-import { renderLegislatorList } from './scripts/render-legislators.ts';
+import { trackerMarkers } from './scripts/render-tracker.ts';
 
 const contentDirectory = fileURLToPath(new URL('./content/', import.meta.url));
 const dataDirectory = fileURLToPath(new URL('./data/', import.meta.url));
@@ -78,11 +78,10 @@ async function renderPage(shell: string, name: string) {
     },
   });
   let content = parser.parse(markdown, { async: false });
-  for (const chamber of ['senate', 'assembly'] as const) {
-    const marker = `<!-- legislators:${chamber} -->`;
+  for (const [marker, render] of Object.entries(trackerMarkers)) {
     if (content.includes(marker)) {
-      const list = await renderLegislatorList(chamber);
-      content = content.replaceAll(marker, () => list);
+      const html = await render();
+      content = content.replaceAll(marker, () => html);
     }
   }
   const toc = sections.length

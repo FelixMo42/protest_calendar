@@ -28,58 +28,28 @@ test.describe('static Markdown', () => {
     ).toHaveText(heading!);
   });
 
-  test('every map item links to a titled page and back', async ({ page }) => {
+  test('site navigation reaches every page', async ({ page }) => {
     await page.goto('/');
-    const homeTitle = await page.title();
-    const map = page.getByRole('table').filter({
-      has: page.getByRole('columnheader', { name: 'Legislative', exact: true }),
-    });
-    const cells = map.locator('tbody td').filter({ hasText: /\S/ });
-    await expect(cells).toHaveCount(6);
-    const destinations = await cells.evaluateAll((items) =>
-      items.map((cell) => ({
-        title: cell.textContent?.trim() ?? '',
-        href: cell.querySelector('a')?.getAttribute('href'),
-      })),
-    );
-    expect(new Set(destinations.map((item) => item.href)).size).toBe(6);
-
-    for (const destination of destinations) {
-      expect(destination.href).toMatch(/^\.\/[a-z-]+\.html$/);
-      await page
-        .getByRole('link', { name: destination.title, exact: true })
-        .click();
-      await expect(page).toHaveTitle(destination.title);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        destination.title,
-      );
-      await expect(
-        page.getByRole('navigation', { name: 'Table of contents' }),
-      ).toHaveCount(0);
-      await page.reload();
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        destination.title,
-      );
-      const styledWidth = await page
-        .locator('main')
-        .evaluate((main) => getComputedStyle(main).maxWidth);
-      expect(styledWidth).toBe('800px');
-      await page
-        .getByRole('link', { name: 'Back to map', exact: true })
-        .click();
-      await expect(page).toHaveTitle(homeTitle);
-      await expect(map).toBeVisible();
+    const nav = page.getByRole('navigation', { name: 'Site' });
+    for (const [name, title] of [
+      ['Groups', 'Groups'],
+      ['Suggest', 'Suggest an event or group'],
+      ['Events', 'AI safety protest tracker'],
+    ]) {
+      await nav.getByRole('link', { name, exact: true }).click();
+      await expect(page).toHaveTitle(title);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(title);
     }
   });
 
   test('contents link to sections and fit beside or above the content', async ({
     page,
   }) => {
-    await page.goto('/');
+    await page.goto('/groups.html');
     const toc = page.getByRole('navigation', { name: 'Table of contents' });
     await expect(toc).toBeVisible();
     const headings = await page
-      .locator('main :is(h2, h3, h4, h5, h6)')
+      .locator('main :is(h2, h3, h4, h5, h6)[id]')
       .evaluateAll((items) =>
         items.map((item) => ({ id: item.id, title: item.textContent ?? '' })),
       );

@@ -1,4 +1,4 @@
 import './styles.css';
-import { initializeMemberSearch } from './member-search';
+import { initializeTracker } from './tracker';
 
-initializeMemberSearch();
+initializeTracker();

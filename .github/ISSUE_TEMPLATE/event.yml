@@ -1,0 +1,42 @@
+name: Suggest an event
+description: Add a protest, march or conference to the tracker.
+title: 'Event: '
+labels: [suggestion, event]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Event name
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: YYYY-MM-DD. Add an end date after a slash for multi-day events.
+      placeholder: 2027-04-10
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: City and country
+    validations:
+      required: true
+  - type: input
+    id: group
+    attributes:
+      label: Organizing group
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the event page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

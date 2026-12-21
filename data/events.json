@@ -1,0 +1,456 @@
+[
+  {
+    "id": "2026-02-16-delhi",
+    "title": "India AI Impact Summit: Make Your Voice Heard",
+    "type": "Protest",
+    "date": "2026-02-16",
+    "end": "2026-02-20",
+    "city": "New Delhi",
+    "country": "India",
+    "group": "pauseai-global",
+    "url": "https://pauseai.info/events/india-summit-2026"
+  },
+  {
+    "id": "2026-02-21-brussels",
+    "title": "PauseCon Brussels",
+    "type": "Conference",
+    "date": "2026-02-21",
+    "city": "Brussels",
+    "country": "Belgium",
+    "group": "pauseai-global",
+    "url": "https://lu.ma/wtuyu7zy"
+  },
+  {
+    "id": "2026-02-23-brussels",
+    "title": "PauseAI Demonstration at the European Parliament",
+    "type": "Protest",
+    "date": "2026-02-23",
+    "city": "Brussels",
+    "country": "Belgium",
+    "group": "pauseai-global",
+    "url": "https://pauseai.info/events/brussels-ep-protest-2026"
+  },
+  {
+    "id": "2026-02-28-london",
+    "title": "PauseAI and Pull the Plug protest",
+    "type": "Protest",
+    "date": "2026-02-28",
+    "city": "London",
+    "country": "UK",
+    "group": "pauseai-uk",
+    "url": "https://pauseai.info/news/protest-london-feb-2026"
+  },
+  {
+    "id": "2026-03-21-montreal",
+    "title": "PauseAI protest at Google",
+    "type": "Protest",
+    "date": "2026-03-21",
+    "city": "Montréal",
+    "country": "Canada",
+    "group": "pauseai-ca",
+    "url": "https://lu.ma/vw3nk8e6"
+  },
+  {
+    "id": "2026-03-21-sf",
+    "title": "March on Anthropic, OpenAI and xAI",
+    "type": "March",
+    "date": "2026-03-21",
+    "city": "San Francisco",
+    "country": "USA",
+    "group": "stop-the-ai-race",
+    "url": "https://stoptherace.ai/"
+  },
+  {
+    "id": "2026-04-13-dc",
+    "title": "PauseAI protest at the US Capitol",
+    "type": "Protest",
+    "date": "2026-04-13",
+    "city": "Washington DC",
+    "country": "USA",
+    "group": "pauseai-us",
+    "url": "https://lu.ma/jogj70dj"
+  },
+  {
+    "id": "2026-05-01-grenoble",
+    "title": "PauseIA protest",
+    "type": "Protest",
+    "date": "2026-05-01",
+    "city": "Grenoble",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/rtlg9u0g"
+  },
+  {
+    "id": "2026-05-01-paris",
+    "title": "PauseIA protest",
+    "type": "Protest",
+    "date": "2026-05-01",
+    "city": "Paris",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/jqsi9hrk"
+  },
+  {
+    "id": "2026-05-02-providence",
+    "title": "PauseAI protest at the Rhode Island State House",
+    "type": "Protest",
+    "date": "2026-05-02",
+    "city": "Providence",
+    "country": "USA",
+    "group": "pauseai-global",
+    "url": "https://lu.ma/5ogpkrwo"
+  },
+  {
+    "id": "2026-07-11-sf",
+    "title": "March on OpenAI, Anthropic and Google DeepMind",
+    "type": "March",
+    "date": "2026-07-11",
+    "city": "San Francisco",
+    "country": "USA",
+    "group": "stop-the-ai-race",
+    "url": "https://missionlocal.org/2026/07/san-francisco-protest-ai-openai-anthropic-google/"
+  },
+  {
+    "id": "2026-07-22-sf",
+    "title": "Occupy OpenAI sit-in",
+    "type": "Protest",
+    "date": "2026-07-22",
+    "end": "2026-09-14",
+    "city": "San Francisco",
+    "country": "USA",
+    "group": "stop-the-ai-race",
+    "url": "https://stoptherace.ai/"
+  },
+  {
+    "id": "2026-08-10-anchorage",
+    "title": "PauseAI protest",
+    "type": "Protest",
+    "date": "2026-08-10",
+    "city": "Anchorage",
+    "country": "USA",
+    "group": "pauseai-global",
+    "url": "https://www.alaskasnewssource.com/2026/08/18/alaskans-advocate-slowing-ai-advance/"
+  },
+  {
+    "id": "2026-09-05-london",
+    "title": "PauseCon London '26",
+    "type": "Conference",
+    "date": "2026-09-05",
+    "end": "2026-09-07",
+    "city": "London",
+    "country": "UK",
+    "group": "pauseai-global",
+    "url": "https://pauseai.info/events/pausecon-london-2026"
+  },
+  {
+    "id": "2026-09-08-melbourne",
+    "title": "PauseAI protest at the Australia AI Summit",
+    "type": "Protest",
+    "date": "2026-09-08",
+    "city": "Melbourne",
+    "country": "Australia",
+    "group": "pauseai-au",
+    "url": "https://lu.ma/4jqbp20b"
+  },
+  {
+    "id": "2026-09-12-amsterdam",
+    "title": "PauseAI marches for the Climate",
+    "type": "March",
+    "date": "2026-09-12",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "group": "pauseai-nl",
+    "url": "https://lu.ma/17zr3639"
+  },
+  {
+    "id": "2026-09-14-dc",
+    "title": "PauseAI protest at the State Department",
+    "type": "Protest",
+    "date": "2026-09-14",
+    "city": "Washington DC",
+    "country": "USA",
+    "group": "pauseai-global",
+    "url": "https://lu.ma/mxuvnerm"
+  },
+  {
+    "id": "2026-09-14-madrid",
+    "title": "PauseAI protest at Anthropic",
+    "type": "Protest",
+    "date": "2026-09-14",
+    "end": "2026-09-18",
+    "city": "Madrid",
+    "country": "Spain",
+    "group": "pauseai-es",
+    "url": "https://lu.ma/29vob4mv"
+  },
+  {
+    "id": "2026-09-15-berlin",
+    "title": "PauseAI protest",
+    "type": "Protest",
+    "date": "2026-09-15",
+    "city": "Berlin",
+    "country": "Germany",
+    "group": "pauseai-de",
+    "url": "https://lu.ma/3pdqt325"
+  },
+  {
+    "id": "2026-09-16-london",
+    "title": "Emergency Westminster Protest",
+    "type": "Protest",
+    "date": "2026-09-16",
+    "city": "London",
+    "country": "UK",
+    "group": "pauseai-uk",
+    "url": "https://lu.ma/gjokfxob"
+  },
+  {
+    "id": "2026-09-19-dc",
+    "title": "Trump and Xi, make an AI pause deal",
+    "type": "Protest",
+    "date": "2026-09-19",
+    "city": "Washington DC",
+    "country": "USA",
+    "group": "people-for-a-pause",
+    "url": "https://lu.ma/ucnncf7s"
+  },
+  {
+    "id": "2026-09-21-brussels",
+    "title": "PauseAI Demonstration: The Timeline",
+    "type": "Protest",
+    "date": "2026-09-21",
+    "city": "Brussels",
+    "country": "Belgium",
+    "group": "pauseai-be",
+    "url": "https://lu.ma/s8bbku99"
+  },
+  {
+    "id": "2026-09-21-toulouse",
+    "title": "PauseIA protest",
+    "type": "Protest",
+    "date": "2026-09-21",
+    "city": "Toulouse",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/878b5hi1"
+  },
+  {
+    "id": "2026-09-23-paris",
+    "title": "Manifestation PauseIA",
+    "type": "Protest",
+    "date": "2026-09-23",
+    "city": "Paris",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/q6hr8d2w"
+  },
+  {
+    "id": "2026-09-25-grenoble",
+    "title": "PauseIA protest",
+    "type": "Protest",
+    "date": "2026-09-25",
+    "city": "Grenoble",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/e3mu0fnj"
+  },
+  {
+    "id": "2026-09-26-montreal",
+    "title": "PauseAI protest, Phillips Square",
+    "type": "Protest",
+    "date": "2026-09-26",
+    "city": "Montréal",
+    "country": "Canada",
+    "group": "pauseai-ca",
+    "url": "https://lu.ma/d40dp5ed"
+  },
+  {
+    "id": "2026-10-24-boise",
+    "title": "PauseAI protest",
+    "type": "Protest",
+    "date": "2026-10-24",
+    "city": "Boise",
+    "country": "USA",
+    "group": "pauseai-global",
+    "url": "https://lu.ma/iw08xfsp"
+  },
+  {
+    "id": "2026-10-25-stockholm",
+    "title": "PauseAI Demonstration",
+    "type": "Protest",
+    "date": "2026-10-25",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "group": "pauseai-se",
+    "url": "https://lu.ma/8nfundik"
+  },
+  {
+    "id": "2026-10-30-veldhoven",
+    "title": "PauseAI demo at ASML",
+    "type": "Protest",
+    "date": "2026-10-30",
+    "city": "Veldhoven",
+    "country": "Netherlands",
+    "group": "pauseai-nl",
+    "url": "https://lu.ma/wko1elj4"
+  },
+  {
+    "id": "2026-11-01-berlin",
+    "title": "Pause AI! For a human future",
+    "type": "Protest",
+    "date": "2026-11-01",
+    "city": "Berlin",
+    "country": "Germany",
+    "group": "pauseai-de",
+    "url": "https://lu.ma/ncr5ylrh"
+  },
+  {
+    "id": "2026-11-14-berlin",
+    "title": "March for an AI Treaty: Berlin",
+    "type": "March",
+    "date": "2026-11-14",
+    "city": "Berlin",
+    "country": "Germany",
+    "group": "pauseai-de",
+    "url": "https://lu.ma/1k7hxuae"
+  },
+  {
+    "id": "2026-11-14-brisbane",
+    "title": "Community gathering on AI and our future",
+    "type": "Protest",
+    "date": "2026-11-14",
+    "city": "Brisbane",
+    "country": "Australia",
+    "group": "pauseai-au",
+    "url": "https://www.facebook.com/share/1FWTCd3Dpz/"
+  },
+  {
+    "id": "2026-11-14-montreal",
+    "title": "March for an AI Treaty",
+    "type": "March",
+    "date": "2026-11-14",
+    "city": "Montréal",
+    "country": "Canada",
+    "group": "pauseai-ca",
+    "url": "https://lu.ma/g93q6ksk"
+  },
+  {
+    "id": "2026-11-14-paris",
+    "title": "Marche pour un traité en IA",
+    "type": "March",
+    "date": "2026-11-14",
+    "city": "Paris",
+    "country": "France",
+    "group": "pauseai-fr",
+    "url": "https://lu.ma/stop-pjeb"
+  },
+  {
+    "id": "2026-11-14-toronto",
+    "title": "March for an AI Treaty",
+    "type": "March",
+    "date": "2026-11-14",
+    "city": "Toronto",
+    "country": "Canada",
+    "group": "pauseai-ca",
+    "url": "https://lu.ma/20vit6m2"
+  },
+  {
+    "id": "2026-11-14-us",
+    "title": "March for an AI Treaty (San Francisco, New York, Washington DC)",
+    "type": "March",
+    "date": "2026-11-14",
+    "city": "San Francisco",
+    "country": "USA",
+    "group": "stop-the-ai-race",
+    "url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363"
+  },
+  {
+    "id": "2026-11-17-brussels",
+    "title": "PauseAI demonstration at the ApplyAI summit",
+    "type": "Protest",
+    "date": "2026-11-17",
+    "city": "Brussels",
+    "country": "Belgium",
+    "group": "pauseai-be",
+    "url": "https://lu.ma/krjiuklt"
+  },
+  {
+    "id": "2026-11-21-london",
+    "title": "March Against AI Extinction",
+    "type": "March",
+    "date": "2026-11-21",
+    "city": "London",
+    "country": "UK",
+    "group": "pauseai-uk",
+    "url": "https://pauseai.uk/demonstrations/march-against-ai-extinction-nov-26"
+  },
+  {
+    "id": "2026-11-21-madrid",
+    "title": "PauseAI protest",
+    "type": "Protest",
+    "date": "2026-11-21",
+    "city": "Madrid",
+    "country": "Spain",
+    "group": "pauseai-es",
+    "url": "https://lu.ma/c969qkzo"
+  },
+  {
+    "id": "2026-11-28-munich",
+    "title": "PauseAI! Stoppt den KI-Kontrollverlust",
+    "type": "Protest",
+    "date": "2026-11-28",
+    "city": "Munich",
+    "country": "Germany",
+    "group": "pauseai-de",
+    "url": "https://lu.ma/e27yijnw"
+  },
+  {
+    "id": "2026-12-05-london",
+    "title": "March Against the Machines (PauseAI bloc)",
+    "type": "March",
+    "date": "2026-12-05",
+    "city": "London",
+    "country": "UK",
+    "group": "pull-the-plug",
+    "url": "https://lu.ma/1387rdxf"
+  },
+  {
+    "id": "2026-12-05-malmo",
+    "title": "PauseAI Demonstration Malmö",
+    "type": "Protest",
+    "date": "2026-12-05",
+    "city": "Malmö",
+    "country": "Sweden",
+    "group": "pauseai-se",
+    "url": "https://lu.ma/kc35rspp"
+  },
+  {
+    "id": "2026-12-05-stockholm",
+    "title": "PauseAI Demonstration",
+    "type": "Protest",
+    "date": "2026-12-05",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "group": "pauseai-se",
+    "url": "https://lu.ma/39ydlykg"
+  },
+  {
+    "id": "2026-12-13-amsterdam",
+    "title": "It's Not Too Late to Regulate AI",
+    "type": "Protest",
+    "date": "2026-12-13",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "group": "pauseai-nl",
+    "url": "https://lu.ma/jjvwvkuk"
+  },
+  {
+    "id": "2027-04-10-london",
+    "title": "March Against AI Extinction",
+    "type": "March",
+    "date": "2027-04-10",
+    "city": "London",
+    "country": "UK",
+    "group": "pauseai-uk",
+    "url": "https://pauseai.uk/demonstrations/march-against-ai-extinction-apr-27"
+  }
+]

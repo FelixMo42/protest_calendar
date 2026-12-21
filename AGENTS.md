@@ -2,8 +2,8 @@
 
 ## Scope
 
-This repository starts as an empty interactive static website. Keep it static
-unless the user asks for a backend. Do not add product content, frameworks, remote
+This repository is a static site that tracks AI safety protests and activist
+groups. Keep it static unless the user asks for a backend. Do not add product content, frameworks, remote
 services, analytics, or deployment infrastructure without a task that needs them.
 
 ## Layout
@@ -18,19 +18,18 @@ services, analytics, or deployment infrastructure without a task that needs them
   Generates unique heading IDs and the `<!-- page-toc -->` navigation from section
   headings. Preserve both template markers when editing the shared shell.
 - `src/main.ts`: browser entry point; add focused modules under `src/` as needed.
-- `scripts/render-legislators.ts`: renders dataset-backed member tables for the
-  `<!-- legislators:senate -->` and `<!-- legislators:assembly -->` Markdown markers.
-- `src/member-search.ts`: browser enhancement for filtering those static tables.
+- `scripts/render-tracker.ts`: renders the `<!-- tracker:events -->`,
+  `<!-- tracker:groups -->` and `<!-- tracker:calendars -->` Markdown markers.
+- `src/tracker.ts`: browser enhancement for the next-protest card, time
+  switch and filters on those static lists.
 - `src/styles.css`: base styles.
 - `public/`: optional files copied unchanged to the build.
-- `data/`: reusable California chamber rosters and shared types; see `data/README.md`.
-  Use member IDs for person references and `seatId` for districts. Vacancies are
-  separate from members. Do not invent missing values or replace current members
-  with election winners before the official rosters change.
-  `nextElectionYear` describes a seat's regular election schedule as of
-  `electionSchedule.asOf`; do not label it as confirmed candidacy or eligibility.
-- `scripts/update-legislators.mjs`: refresh both datasets from official rosters;
-  review changes after running `npm run data:update`.
+- `data/`: `events.json` and `groups.json`, with types in `types.ts`; see
+  `data/README.md`. Events refer to groups by `id`. Links must be https. Do not
+  invent events, dates or links: every listing needs a public source.
+- `scripts/tracker-data.mjs` and `scripts/check-tracker.mjs`: shared loader and
+  validator used by the build, `npm run data:check` and the data tests.
+- `.github/ISSUE_TEMPLATE/`: forms visitors use to suggest events and groups.
 - `tests/`: Playwright tests against the production build.
 - `docs/`: development plans and architectural decisions.
 - `dist/`: generated output; never edit or commit it.
@@ -67,7 +66,7 @@ services, analytics, or deployment infrastructure without a task that needs them
 - `npm run preview`: serve the production build locally.
 - `npm run format`: format repository files.
 - `npm run check`: formatting, production build, desktop/mobile smoke tests.
-- `npm run data:check`: offline dataset validation and importer regression tests.
+- `npm run data:check`: offline validation of the tracker data and its tests.
 
 Agents can use their available browser tools with the local server. No particular
 agent provider, hosted service, or external credential is required.

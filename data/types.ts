@@ -1,51 +1,34 @@
-/** Shared shape of the generated JSON databases. Missing source fields are null. */
-export interface Office {
-  kind: 'capitol' | 'district';
-  address: string | null;
-  room: string | null;
-  phone: string | null;
+export type EventType = 'Protest' | 'March' | 'Conference';
+
+export interface TrackerEvent {
+  /** Stable id, conventionally `YYYY-MM-DD-city`. */
+  id: string;
+  title: string;
+  type: EventType;
+  /** Local start date, `YYYY-MM-DD`. */
+  date: string;
+  /** Local end date for multi-day events, `YYYY-MM-DD`. */
+  end?: string;
+  city: string;
+  country: string;
+  /** Id of the organizing group in `groups.json`. */
+  group: string;
+  /** Organizer's event page or a news report; always https. */
+  url: string;
 }
 
-export interface SeatRecord {
-  district: number;
-  seatId: string;
-  profileUrl: string;
-  contactUrl: string | null;
-  counties: string[] | null;
-  offices: Office[];
-  sourceUrls: string[];
-  verifiedAt: string;
-  /** Next regular election for this seat; does not establish candidacy. */
-  nextElectionYear: number;
-}
+export type GroupKind =
+  'Global network' | 'Independent group' | 'National chapter';
 
-export interface Legislator extends SeatRecord {
+export interface TrackerGroup {
   id: string;
   name: string;
-  sourceName: string;
-  party: 'Democratic' | 'Republican' | 'Independent';
-  portraitUrl: string | null;
-}
-
-export interface Vacancy extends SeatRecord {
-  status: 'vacant';
-}
-
-export interface LegislatorDataset {
-  schemaVersion: 2;
-  jurisdiction: 'US-CA';
-  chamber: 'senate' | 'assembly';
-  title: string;
-  seatCount: number;
-  memberCount: number;
-  vacancyCount: number;
-  retrievedAt: string;
-  source: { url: string; sha256: string };
-  electionSchedule: {
-    asOf: string;
-    kind: 'next-regular-seat-election';
-    sourceUrls: string[];
-  };
-  members: Legislator[];
-  vacancies: Vacancy[];
+  kind: GroupKind;
+  country: string;
+  url?: string;
+  /** Public events calendar, if the group keeps one. */
+  calendar?: string;
+  /** Contact address shown as text when there is no website. */
+  contact?: string;
+  focus?: string;
 }
