@@ -77,7 +77,7 @@ export async function renderEvents() {
       <button type="button" data-when="all" aria-pressed="false">All</button>
     </div>
     <label class="visually-hidden" for="event-search">Search events</label>
-    <input id="event-search" type="search" placeholder="Search title, city or group" autocomplete="off">
+    <input id="event-search" type="search" placeholder="Search events  /" autocomplete="off">
     <label class="visually-hidden" for="event-country">Country</label>
     <select id="event-country"><option value="">All countries</option>${options(sorted.map((event) => event.country))}</select>
     <label class="visually-hidden" for="event-group">Group</label>
@@ -107,8 +107,8 @@ function renderGroup(group: TrackerGroup) {
     group.focus ?? '',
   ].join(' ');
   return `<li class="group group-${group.kind === 'National chapter' ? 'chapter' : 'main'}" data-group-card data-search="${escapeHtml(search)}">
-  <p class="group-meta"><span class="tag">${escapeHtml(group.kind)}</span> ${escapeHtml(group.country)}</p>
   <h3>${escapeHtml(group.name)}</h3>
+  <p class="group-meta"><span class="tag">${escapeHtml(group.kind)}</span> ${escapeHtml(group.country)}</p>
   ${group.focus ? `<p>${escapeHtml(group.focus)}</p>` : ''}
   ${group.contact ? `<p>Contact: ${escapeHtml(group.contact)}</p>` : ''}
   ${links ? `<p class="group-links">${links}</p>` : ''}
@@ -126,7 +126,7 @@ export async function renderGroups() {
   return `<section class="tracker" data-group-directory aria-label="Groups">
   <div class="tracker-controls" data-controls hidden>
     <label class="visually-hidden" for="group-search">Search groups</label>
-    <input id="group-search" type="search" placeholder="Search groups or countries" autocomplete="off">
+    <input id="group-search" type="search" placeholder="Search groups  /" autocomplete="off">
   </div>
   <p class="tracker-count" data-count aria-live="polite">${groups.length} groups</p>
   <ul class="groups">

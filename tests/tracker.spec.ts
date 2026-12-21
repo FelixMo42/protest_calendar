@@ -108,3 +108,14 @@ test.describe('without JavaScript', () => {
     );
   });
 });
+
+test('slash focuses search and Escape clears it', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('body').press('/');
+  const search = page.getByLabel('Search events');
+  await expect(search).toBeFocused();
+  await search.pressSequentially('london');
+  await search.press('Escape');
+  await expect(search).toHaveValue('');
+  await expect(search).not.toBeFocused();
+});

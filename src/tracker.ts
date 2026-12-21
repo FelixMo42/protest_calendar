@@ -160,7 +160,41 @@ function initializeGroups(directory: HTMLElement) {
   update();
 }
 
+/** `/` focuses the page's search box; Escape clears and leaves it. */
+function initializeShortcuts() {
+  const search = document.querySelector<HTMLInputElement>(
+    'main input[type="search"]',
+  );
+  if (!search) return;
+  document.addEventListener('keydown', (event) => {
+    const target = event.target as HTMLElement | null;
+    const typing = target?.closest('input, select, textarea');
+    if (event.key === '/' && !typing && !event.metaKey && !event.ctrlKey) {
+      event.preventDefault();
+      search.focus();
+      search.select();
+    } else if (event.key === 'Escape' && target === search) {
+      search.value = '';
+      search.dispatchEvent(new Event('input'));
+      search.blur();
+    }
+  });
+}
+
+function markCurrentPage() {
+  const page = location.pathname.split('/').pop() || 'index.html';
+  document
+    .querySelectorAll<HTMLAnchorElement>('.site-header nav a')
+    .forEach((link) => {
+      if (link.getAttribute('href') === `./${page}`) {
+        link.setAttribute('aria-current', 'page');
+      }
+    });
+}
+
 export function initializeTracker() {
+  markCurrentPage();
+  initializeShortcuts();
   document
     .querySelectorAll<HTMLElement>('[data-tracker]')
     .forEach(initializeEvents);
